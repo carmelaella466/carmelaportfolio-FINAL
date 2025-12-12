@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #f3eaff, #ece3ff);
+  color: #333;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  background-color: #6a0dad;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  
+}
+
+.hero-img img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 20px;
+ 
+}
+
+/* NAVIGATION */
+.navbar {
+  background: #4b0082;
+  text-align: center;
+  padding: 10px;
+  
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+/* ABOUT SECTION */
+.about {
+  padding: 40px 20px;
+  background: #e5d4ff;
+}
+
+.about h2 {
+  color: #4b0082;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-img {
+  width: 200px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  max-width: 600px;
+  text-align: center;
+}
+
+/* FEATURED WORK */
+.featured {
+  background: #fff0ff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.featured h2 {
+  color: #6a0dad;
+  margin-bottom: 20px;
+}
+
+.work-gallery img {
+  width: 200px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 50px #170359;
+}
+
+
+ .button-container {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+    border: 2px solid transparent;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+  }
+
+  .btn:active {
+    transform: translateY(0);
+  }
+
+ .projects {
+    background-color: #f7f7f7;
+}
+
+.project-card img {
+    width: 200px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.projects h2{
+    text-align: center;
+    font-weight: 100px;
+}
+/* CONTACT */
+.contact {
+  background: #6a0dad;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact li {
+  margin: 10px 0;
+  font-size: 1em;
+}
